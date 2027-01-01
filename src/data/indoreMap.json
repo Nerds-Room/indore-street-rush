@@ -1,0 +1,145 @@
+{
+  "landmarks": [
+    {
+      "id": "rajwada",
+      "name": "Rajwada Palace",
+      "subtitle": "Historic 7-Story Maratha Palace",
+      "lat": 22.7186,
+      "lon": 75.847,
+      "color": 14251782,
+      "x": -52.7,
+      "z": 29.8
+    },
+    {
+      "id": "sarafa",
+      "name": "Sarafa Bazaar",
+      "subtitle": "Midnight Street Food Capital",
+      "lat": 22.7177,
+      "lon": 75.8525,
+      "color": 15485081,
+      "x": -36.6,
+      "z": 32.7
+    },
+    {
+      "id": "chappan",
+      "name": "Chappan Dukaan",
+      "subtitle": "56 Shops & Poha-Jalebi Hub",
+      "lat": 22.7244,
+      "lon": 75.8839,
+      "color": 1096065,
+      "x": 55.3,
+      "z": 11.4
+    },
+    {
+      "id": "vijaynagar",
+      "name": "Vijay Nagar Square",
+      "subtitle": "AB Road Tech & Nerds Room Hub",
+      "lat": 22.7533,
+      "lon": 75.8937,
+      "color": 6514417,
+      "x": 84.0,
+      "z": -80.2
+    },
+    {
+      "id": "supercorridor",
+      "name": "Super Corridor IT Hub",
+      "subtitle": "TCS / Infosys Tech Corridor",
+      "lat": 22.772,
+      "lon": 75.822,
+      "color": 440020,
+      "x": -125.8,
+      "z": -139.5
+    }
+  ],
+  "roads": [
+    {
+      "name": "MG Road (Rajwada -> Palasia)",
+      "points": [
+        [
+          -52.7,
+          29.8
+        ],
+        [
+          -8.8,
+          26.0
+        ],
+        [
+          55.3,
+          11.4
+        ]
+      ]
+    },
+    {
+      "name": "Sarafa Link Road",
+      "points": [
+        [
+          -52.7,
+          29.8
+        ],
+        [
+          -36.6,
+          32.7
+        ],
+        [
+          -8.8,
+          26.0
+        ]
+      ]
+    },
+    {
+      "name": "AB Road / BRTS Corridor",
+      "points": [
+        [
+          -8.8,
+          26.0
+        ],
+        [
+          55.6,
+          -0.0
+        ],
+        [
+          84.0,
+          -80.2
+        ],
+        [
+          96.5,
+          -126.9
+        ]
+      ]
+    },
+    {
+      "name": "Super Corridor",
+      "points": [
+        [
+          -125.8,
+          -139.5
+        ],
+        [
+          -38.0,
+          -107.8
+        ],
+        [
+          84.0,
+          -80.2
+        ]
+      ]
+    },
+    {
+      "name": "Airport - Rajwada Road",
+      "points": [
+        [
+          -125.8,
+          -139.5
+        ],
+        [
+          -96.5,
+          -44.4
+        ],
+        [
+          -52.7,
+          29.8
+        ]
+      ]
+    }
+  ]
+}
