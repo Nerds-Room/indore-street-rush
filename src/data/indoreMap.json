@@ -3,7 +3,9 @@
     {
       "id": "rajwada",
       "name": "Rajwada Palace",
-      "subtitle": "Historic 7-Story Maratha Palace",
+      "subtitle": "Historic 7-Story Holkar Palace (1766)",
+      "fact": "Built by the Holkars of the Maratha Empire in 1766, famous for its 7-story Indo-Saracenic facade and Ahilyabai Holkar garden.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Indore_Rajwada01.jpg/640px-Indore_Rajwada01.jpg",
       "lat": 22.7186,
       "lon": 75.847,
       "color": 14251782,
@@ -11,19 +13,35 @@
       "z": 29.8
     },
     {
+      "id": "lalbagh",
+      "name": "Lal Bagh Palace",
+      "subtitle": "Grand Holkar Residence & Columns",
+      "fact": "A neoclassical Holkar palace on the Khan River banks featuring Corinthian columns and ornate Italian marble halls.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Lalbagh_palace%2C_Indore.jpg/640px-Lalbagh_palace%2C_Indore.jpg",
+      "lat": 22.7003,
+      "lon": 75.8465,
+      "color": 16158000,
+      "x": -54.1,
+      "z": 87.8
+    },
+    {
       "id": "sarafa",
       "name": "Sarafa Bazaar",
-      "subtitle": "Midnight Street Food Capital",
+      "subtitle": "Jewellery by Day, Night Food Street",
+      "fact": "Indore's legendary midnight food street famous for Joshi Dahi Bada, Bhutte ka Kees, Garadu, and Giant Jaleba.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Indore_Rajwada01.jpg/640px-Indore_Rajwada01.jpg",
       "lat": 22.7177,
-      "lon": 75.8525,
+      "lon": 75.8545,
       "color": 15485081,
-      "x": -36.6,
+      "x": -30.7,
       "z": 32.7
     },
     {
       "id": "chappan",
       "name": "Chappan Dukaan",
-      "subtitle": "56 Shops & Poha-Jalebi Hub",
+      "subtitle": "56 Shops Smart Food Street",
+      "fact": "200-meter pedestrian food plaza in New Palasia with 56 iconic stalls serving Poha-Jalebi, Johnny Hot Dog & Shikanji.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Rajwada_Palace%2C_Indore.jpg/640px-Rajwada_Palace%2C_Indore.jpg",
       "lat": 22.7244,
       "lon": 75.8839,
       "color": 1096065,
@@ -34,112 +52,51 @@
       "id": "vijaynagar",
       "name": "Vijay Nagar Square",
       "subtitle": "AB Road Tech & Nerds Room Hub",
+      "fact": "Indore's modern commercial and startup district along the BRTS corridor, hosting meetups and hackathons.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Lalbagh_palace%2C_Indore.jpg/640px-Lalbagh_palace%2C_Indore.jpg",
       "lat": 22.7533,
       "lon": 75.8937,
       "color": 6514417,
-      "x": 84.0,
+      "x": 84,
       "z": -80.2
     },
     {
       "id": "supercorridor",
       "name": "Super Corridor IT Hub",
       "subtitle": "TCS / Infosys Tech Corridor",
+      "fact": "Indore's wide futuristic IT & Metro corridor connecting the airport to major software campuses.",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Rajwada_Palace%2C_Indore.jpg/640px-Rajwada_Palace%2C_Indore.jpg",
       "lat": 22.772,
       "lon": 75.822,
-      "color": 440020,
+      "color": 439988,
       "x": -125.8,
       "z": -139.5
     }
   ],
   "roads": [
     {
-      "name": "MG Road (Rajwada -> Palasia)",
-      "points": [
-        [
-          -52.7,
-          29.8
-        ],
-        [
-          -8.8,
-          26.0
-        ],
-        [
-          55.3,
-          11.4
-        ]
-      ]
+      "name": "MG Road (Rajwada -> Chappan Dukaan)",
+      "points": [[-52.7, 29.8], [-8.8, 26.0], [55.3, 11.4]]
     },
     {
       "name": "Sarafa Link Road",
-      "points": [
-        [
-          -52.7,
-          29.8
-        ],
-        [
-          -36.6,
-          32.7
-        ],
-        [
-          -8.8,
-          26.0
-        ]
-      ]
+      "points": [[-52.7, 29.8], [-30.7, 32.7], [-8.8, 26.0]]
+    },
+    {
+      "name": "Lal Bagh - Rajwada Heritage Road",
+      "points": [[-54.1, 87.8], [-52.7, 58.0], [-52.7, 29.8]]
     },
     {
       "name": "AB Road / BRTS Corridor",
-      "points": [
-        [
-          -8.8,
-          26.0
-        ],
-        [
-          55.6,
-          -0.0
-        ],
-        [
-          84.0,
-          -80.2
-        ],
-        [
-          96.5,
-          -126.9
-        ]
-      ]
+      "points": [[-8.8, 26.0], [55.3, 11.4], [84, -80.2], [96.6, -126.9]]
     },
     {
       "name": "Super Corridor",
-      "points": [
-        [
-          -125.8,
-          -139.5
-        ],
-        [
-          -38.0,
-          -107.8
-        ],
-        [
-          84.0,
-          -80.2
-        ]
-      ]
+      "points": [[-125.8, -139.5], [-38.1, -107.8], [84, -80.2]]
     },
     {
       "name": "Airport - Rajwada Road",
-      "points": [
-        [
-          -125.8,
-          -139.5
-        ],
-        [
-          -96.5,
-          -44.4
-        ],
-        [
-          -52.7,
-          29.8
-        ]
-      ]
+      "points": [[-125.8, -139.5], [-96.6, -44.3], [-52.7, 29.8]]
     }
   ]
 }
